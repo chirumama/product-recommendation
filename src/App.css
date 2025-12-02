@@ -1,38 +1,147 @@
-.App {
+.app-root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e5e7eb;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.app-header {
+  max-width: 900px;
+  margin: 0 auto 24px auto;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.subtitle {
+  font-size: 0.95rem;
+  color: #9ca3af;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.App-link {
-  color: #61dafb;
+.panel {
+  background: #020617;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid #1f2937;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.left-panel textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.left-panel textarea:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.left-panel button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #22c55e;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.left-panel button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.error-text {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #f97373;
+}
+
+.debug-box {
+  margin-top: 16px;
+  background: #020617;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px dashed #374151;
+}
+
+.debug-box pre {
+  margin: 0;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.products-section {
+  margin-bottom: 18px;
+}
+
+.products-section h2 {
+  margin-bottom: 8px;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+.product-card {
+  background: #020617;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #1f2937;
+}
+
+.product-card.highlighted {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1px #22c55e33;
+}
+
+.product-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.price {
+  font-weight: 600;
+  color: #22c55e;
+  margin-bottom: 4px;
+}
+
+.category {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.description {
+  font-size: 0.8rem;
+  color: #d1d5db;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #9ca3af;
 }
